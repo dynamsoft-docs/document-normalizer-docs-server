@@ -1,0 +1,43 @@
+---
+layout: null
+sitemap: false
+---
+
+# Document Normalizer - Server Editions (v3.x)
+
+> This Layer URL: https://www.dynamsoft.com/document-normalizer/docs/server/
+
+This documentation covers the Document Normalizer module of Dynamsoft Capture Vision SDK v3.x. It defines the Document Normalizer APIs for server-side language editions.
+
+**Language Editions:**
+- Python: https://www.dynamsoft.com/document-normalizer/docs/server/programming/python/api-reference/processed-document-result.md
+- Java: https://www.dynamsoft.com/document-normalizer/docs/server/programming/java/api-reference/processed-document-result.md
+- .NET: https://www.dynamsoft.com/document-normalizer/docs/server/programming/dotnet/api-reference/processed-document-result.md
+- C++: https://www.dynamsoft.com/document-normalizer/docs/server/programming/cplusplus/api-reference/processed-document-result.md
+
+## LLM Guidance
+
+- `CaptureVisionRouter`, from the Workflow Layer, is the entry point. This layer documents the Document Normalizer results, settings, and module classes.
+- In Python, install the `dynamsoft-capture-vision-bundle` package. In .NET, install the `Dynamsoft.DotNet.CaptureVision.Bundle` NuGet package.
+- The preset template `DetectAndNormalizeDocument_Default` detects document boundaries and normalizes the documents. `DetectDocumentBoundaries_Default` only detects, and `NormalizeDocument_Default` only normalizes.
+- `ProcessedDocumentResult` holds the detected quadrilaterals, the deskewed images, and the enhanced images.
+- `SimplifiedDocumentNormalizerSettings` holds the simple settings. The full parameter reference is at https://www.dynamsoft.com/capture-vision/docs/core/parameters/reference/.
+- Sample code is in the user guides for .NET (https://www.dynamsoft.com/capture-vision/docs/server/programming/dotnet/user-guide/document-scanner.md) and C++ (https://www.dynamsoft.com/capture-vision/docs/server/programming/cplusplus/user-guide/document-scanner.md), and in the official samples for Python (https://github.com/Dynamsoft/capture-vision-python-samples/blob/main/Samples/document_scanner.py) and Java (https://github.com/Dynamsoft/capture-vision-java-samples/blob/main/Samples/DocumentScanner/src/main/java/DocumentScanner.java).
+
+## Related Layers
+
+**Workflow Layer (CaptureVisionRouter):**
+- Server Editions: https://www.dynamsoft.com/capture-vision/docs/server/llms.txt
+- Web Editions: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
+- Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
+
+**Core Concepts & Parameter Layer:**
+- Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+**Other Document Normalizer Editions:**
+- Mobile Editions: https://www.dynamsoft.com/document-normalizer/docs/mobile/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore or article.url contains '/detected-quads-result' %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
